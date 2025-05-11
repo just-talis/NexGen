@@ -1,0 +1,69 @@
+.hero {
+  position: relative;
+  overflow: hidden;
+  height: 110vh;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 32px;
+  padding-top: 144px;
+  background-color: #051112;
+  cursor: text;
+  background-image: url("/dots.png");
+  h1 {
+    max-width: 1015px;
+    text-align: center;
+    font-size: 60px;
+    font-weight: 500;
+    line-height: 72px;
+  }
+  span {
+    color: #b5ff00;
+  }
+  p {
+    font-size: 24px;
+    font-weight: 500;
+    line-height: 32px;
+    max-width: 710px;
+    text-align: center;
+    color: #fff;
+  }
+}
+
+.marquee {
+  position: absolute;
+  bottom: -29px;
+  z-index: 10;
+  width: 100vw;
+  height: 367px;
+  overflow: hidden;
+  cursor: default;
+  // &:hover &_container {
+  //   animation-play-state: paused;
+  // }
+  &_container {
+    gap: 26px;
+    display: grid;
+    align-items: end;
+    grid-template-columns: repeat(10, 1fr);
+    width: 200vw;
+    animation-name: marquee-content;
+    animation-duration: 20s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+
+    img {
+      position: static !important;
+    }
+  }
+}
+
+@keyframes marquee-content {
+  from {
+    transform: translateX(0%);
+  }
+  to {
+    transform: translateX(calc(-50% - 14px));
+  }
+}

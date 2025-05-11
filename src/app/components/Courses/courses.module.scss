@@ -1,0 +1,74 @@
+.section {
+  background-color: #f5f5f5;
+  padding: 80px 0px;
+  &_container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 80px;
+  }
+}
+
+.imageCard {
+  height: 196px;
+  width: 100%;
+}
+
+.header {
+  font-size: 2rem;
+  font-weight: 500;
+  margin-bottom: 15px;
+}
+
+.p {
+  font-weight: 500;
+  font-size: 1.125rem;
+  line-height: 1.6;
+}
+
+.cardsWrapper {
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+}
+
+.pills {
+  display: flex;
+  padding-top: 20px;
+  span {
+    background: #fff;
+    padding: 8px 10px;
+    border: 1px solid #8a959c;
+    color: #8a959c;
+    border-radius: 30px;
+    margin: -2px;
+    font-size: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+}
+
+.card {
+  background-color: #fff;
+  border-radius: 1rem;
+  padding: 16px;
+  border: #98a2b324 5px solid;
+  transition-duration: 0.5s;
+  cursor: pointer;
+  &:hover {
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    transform: translateY(-4px);
+  }
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  p {
+    min-height: 100px;
+  }
+}
+
+.cardTitle {
+  margin: 0.5rem 0;
+}

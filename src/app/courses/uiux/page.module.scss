@@ -1,0 +1,62 @@
+.hero {
+  background-image: linear-gradient(#051112e5, #051112e5),
+    url("/images/UIUX.jpeg");
+  background-size: cover;
+  background-position: center;
+  min-height: 876px;
+  display: flex;
+  color: #fff;
+  justify-content: center;
+  align-items: center;
+  &_section {
+    max-width: 1056px;
+    display: flex;
+    flex-direction: column;
+  }
+  h1 {
+    font-weight: 500;
+    font-size: 60px;
+    line-height: 72px;
+    letter-spacing: 0%;
+  }
+  p {
+    font-weight: 300;
+    font-size: 20px;
+    line-height: 32px;
+    letter-spacing: 0%;
+    margin-top: 16px;
+    margin-bottom: 43px;
+    max-width: 1056px;
+    gap: 17px;
+  }
+  &_btn {
+    display: flex;
+    button {
+      font-size: 13px;
+      padding: 20px 24px;
+      font-family: "ClashDisplay";
+      font-weight: 500;
+      border-radius: 96.34px;
+      border: solid 2px #ffffff;
+      margin: -10px;
+    }
+    button:nth-child(1) {
+      background-color: #b5ff00;
+    }
+    button:nth-child(2) {
+      background-color: #ffe300;
+    }
+    button:nth-child(3) {
+      background-color: #fade95;
+    }
+    button:nth-child(4) {
+      background-color: #fff0f0;
+    }
+    button:nth-child(5) {
+      background-color: #f0f9ff;
+    }
+    button:nth-child(6) {
+      background-color: #e6e8ea;
+    }
+  }
+}

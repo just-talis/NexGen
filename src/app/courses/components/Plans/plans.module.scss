@@ -1,0 +1,114 @@
+.section {
+  background-color: #0c2526;
+  padding: 80px 0px;
+  &_container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 80px;
+  }
+}
+
+.header {
+  justify-content: center;
+  align-items: center;
+  display: flex;
+  color: white;
+  font-size: 2rem;
+  font-weight: 500;
+}
+
+.card {
+  background-color: #ddff8a;
+  width: 600px;
+  border-radius: 32px;
+  color: #051112;
+  padding: 48px 32px;
+  transition-duration: 0.5s;
+  cursor: pointer;
+  &:hover {
+    border-color: #202020;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    transform: translateY(-4px);
+  }
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  min-height: 381px;
+
+  &_two {
+    background-color: #4c6b00;
+    .session {
+      h4,
+      &_number {
+        color: #ddff8a;
+      }
+      &_title {
+        color: #ffffff;
+        button {
+          background: #648c00;
+          color: #ffffff;
+        }
+      }
+      &_description {
+        color: #ffffff;
+      }
+    }
+  }
+}
+
+.contentWrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.cardsWrapper {
+  display: flex;
+  flex-direction: column;
+  column-gap: 20px;
+  row-gap: 29px;
+  max-height: 381px;
+  flex-wrap: wrap;
+}
+
+.session {
+  h4 {
+    font-size: 16px;
+    font-weight: 500;
+    text-transform: uppercase;
+    color: #4c6b00;
+    line-height: 120%;
+  }
+  &_number {
+    display: block;
+    font-size: 60px;
+    line-height: 72px;
+    font-weight: 500;
+    color: #4c6b00;
+  }
+  &_title {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    button {
+      background-color: #e8ffb0;
+      color: #0d292a;
+      padding: 8px 16px;
+      border: none;
+      outline: none;
+      border-radius: 12px;
+      font-size: 16px;
+      font-weight: 400;
+      font-family: "ClashDisplay";
+    }
+  }
+  &_description {
+    font-size: 18px;
+    line-height: 28px;
+    font-weight: 400;
+    margin-top: 24px;
+    color: #051112;
+  }
+}
