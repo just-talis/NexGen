@@ -9,10 +9,10 @@ export default function NexUnique() {
           <h2 className={styles.header}>What makes Nex unique?</h2>
           <p className={styles.description}>
             At NexGen, your ability to create your own unique learning
-            experience is very important to us, that's why we give our learners
-            access to courses tailored to cater to their specific needs with
-            real-time applicable learning outcomes that can aid professional
-            development in their careers.
+            experience is very important to us, that&apos;s why we give our
+            learners access to courses tailored to cater to their specific needs
+            with real-time applicable learning outcomes that can aid
+            professional development in their careers.
           </p>
         </div>
         <div className={styles.contentWrapper}>

@@ -34,9 +34,9 @@ export default function Mission() {
             <div className={styles.card_two}>
               <h3 className={styles.card_title}>Our Vision</h3>
               <p className={styles.card_descr}>
-                We aspire to be Africa's leading EdTech company, nurturing tech
-                trailblazers who make an indelible impact in the ever-evolving
-                world of technology.
+                We aspire to be Africa&apos;s leading EdTech company, nurturing
+                tech trailblazers who make an indelible impact in the
+                ever-evolving world of technology.
                 <span>
                   Our vision is to be a beacon of innovation in tech education,
                   leading the charge and empowering learners to become digital

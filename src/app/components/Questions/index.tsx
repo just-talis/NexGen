@@ -1,5 +1,4 @@
 import styles from "./questions.module.scss";
-import Image from "next/image";
 
 export default function Questions() {
   return (

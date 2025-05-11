@@ -1,9 +1,7 @@
 import Alumni from "./components/Alumni";
 import Questions from "./components/Questions";
-import Footer from "./components/Footer";
 import Button from "./components/Button";
 import Courses from "./components/Courses";
-import Mentor from "./components/Mentor";
 import NexUnique from "./components/NexUnique";
 import styles from "./page.module.scss";
 import Image from "next/image";
@@ -110,7 +108,7 @@ export default function Page() {
       </div>
       <NexUnique />
       <Courses />
-      <Mentor />
+      {/* <Mentor /> */}
       <Alumni />
       <Questions />
     </main>

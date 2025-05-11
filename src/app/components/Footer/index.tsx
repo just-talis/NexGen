@@ -47,8 +47,8 @@ export default function Footer() {
           <div>
             <h3>Subscribe to our newsletter</h3>
             <p>
-              The stories you'll be talking about tomorrow —delivered straight
-              to your inbox today
+              The stories you&apos;ll be talking about tomorrow —delivered
+              straight to your inbox today
             </p>
             <div className={styles.footer_form}>
               <input type="email" placeholder="EMAIL ADDRESS" />

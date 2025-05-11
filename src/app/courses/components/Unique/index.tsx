@@ -50,9 +50,10 @@ export default function Unique() {
               </div>
               <h3 className={styles.cardTitle}>Part-Time Learning</h3>
               <p>
-                Learning doesn't have to mean putting your life on hold. We've
-                designed our courses, certificates, and degrees to give you the
-                flexibility to pace your studies to fit your schedule.
+                Learning doesn&apos;t have to mean putting your life on hold.
+                We&apos;ve designed our courses, certificates, and degrees to
+                give you the flexibility to pace your studies to fit your
+                schedule.
               </p>
             </div>
           </div>
