@@ -7,7 +7,10 @@ export default function Nav() {
   return (
     <nav className={styles.nav}>
       <div className={styles.nav_container}>
-        <Image src="/logo.svg" alt="Logo" width={110} height={20} />
+        <Link href={"/"}>
+          <Image src="/logo.svg" alt="Logo" width={110} height={20} />
+        </Link>
+
         <ul>
           <li>
             <Link href={"/courses"}>Courses</Link>
@@ -20,10 +23,13 @@ export default function Nav() {
             <Link href={"/contact"}>Contact Us</Link>
           </li>
         </ul>
-        <Button>
+        <Button className={styles.courses}>
           {" "}
           <Link href={"/courses"}>View Courses</Link>
         </Button>
+        <button className={styles.ham}>
+          <Image src="/ham.svg" alt="ham" width={30} height={25} />
+        </button>
       </div>
     </nav>
   );

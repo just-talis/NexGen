@@ -1,18 +1,12 @@
 import styles from "./mission.module.scss";
-import Image from "next/image";
+// import Image from "next/image";
 
 export default function Mission() {
   return (
     <section className={styles.section}>
       <div className={styles.section_container}>
         <div className={styles.contentWrapper}>
-          <Image
-            className={styles.imageWrapper}
-            src="/images/Vision.png"
-            alt="Vision"
-            width={1215}
-            height={488}
-          />
+          <div className={styles.imageWrapper}></div>
           <div className={styles.cardsWrapper}>
             <div className={styles.card}>
               <h3 className={styles.card_title}>Our Mission</h3>

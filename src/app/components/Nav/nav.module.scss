@@ -11,6 +11,7 @@
     display: flex;
     justify-content: space-between;
     align-items: center;
+    padding-inline: 20px;
     ul {
       display: flex;
       align-items: center;
@@ -18,10 +19,28 @@
       list-style: none;
       color: #8a959c;
       cursor: pointer;
+      @media (max-width: 800px) {
+        display: none;
+      }
       li:hover {
         color: #b5ff00;
         transition-duration: 0.5s;
       }
     }
+  }
+}
+.ham {
+  display: none;
+  background: none;
+  outline: none;
+  border: none;
+  @media (max-width: 800px) {
+    display: block;
+  }
+}
+
+.courses {
+  @media (max-width: 800px) {
+    display: none;
   }
 }

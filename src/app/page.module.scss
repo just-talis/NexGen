@@ -2,6 +2,7 @@
   position: relative;
   overflow: hidden;
   height: 110vh;
+  max-height: 850px;
   color: white;
   display: flex;
   flex-direction: column;
@@ -11,12 +12,16 @@
   background-color: #051112;
   cursor: text;
   background-image: url("/dots.png");
+  padding-inline: 20px;
   h1 {
     max-width: 1015px;
     text-align: center;
     font-size: 60px;
     font-weight: 500;
-    line-height: 72px;
+    line-height: calc(72px / 60px);
+    @media (max-width: 800px) {
+      font-size: 40px;
+    }
   }
   span {
     color: #b5ff00;
@@ -24,10 +29,13 @@
   p {
     font-size: 24px;
     font-weight: 500;
-    line-height: 32px;
+    line-height: calc(32px / 24px);
     max-width: 710px;
     text-align: center;
     color: #fff;
+    @media (max-width: 800px) {
+      font-size: 18px;
+    }
   }
 }
 
@@ -36,9 +44,12 @@
   bottom: -29px;
   z-index: 10;
   width: 100vw;
-  height: 367px;
+  max-height: 367px;
   overflow: hidden;
   cursor: default;
+  @media (max-width: 800px) {
+    display: none;
+  }
   // &:hover &_container {
   //   animation-play-state: paused;
   // }
