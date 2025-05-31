@@ -1,22 +1,28 @@
 .hero {
   position: relative;
   overflow: hidden;
-  height: 55vh;
+  min-height: 55vh;
   color: white;
   display: flex;
   flex-direction: column;
   align-items: center;
   gap: 32px;
   padding-top: 144px;
+  padding-bottom: 50px;
   background-color: #051112;
   cursor: text;
   background-image: url("/dots.png");
+  padding-inline: 20px;
   h1 {
     max-width: 1217px;
     text-align: center;
     font-size: 60px;
     font-weight: 500;
-    line-height: 72px;
+    line-height: calc(72px / 60px);
+    @media (max-width: 800px) {
+      font-size: 40px;
+      font-weight: 600;
+    }
   }
   span {
     color: #b5ff00;
@@ -24,9 +30,12 @@
   p {
     font-size: 24px;
     font-weight: 400;
-    line-height: 32px;
+    line-height: calc(32px / 24px);
     max-width: 710px;
     text-align: center;
     color: #fff;
+    @media (max-width: 800px) {
+      font-size: 18px;
+    }
   }
 }

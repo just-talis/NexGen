@@ -1,6 +1,5 @@
 import styles from "./explore.module.scss";
 import Button from "@/app/components/Button";
-// import Image from "next/image";
 
 export default function Explore() {
   return (

@@ -24,8 +24,10 @@ export default function Tutor() {
           </div>
           <div className={styles.positions}>
             <div className={styles.positions_item}>
-              <h6>Oyefeso Afolabi</h6>
-              <p>Managing Director</p>
+              <div className={styles.positions_name}>
+                <h6>Oyefeso Afolabi</h6>
+                <p>Managing Director</p>
+              </div>
               <div className={styles.icons}>
                 <div className={styles.icon}>
                   <Image
@@ -44,8 +46,11 @@ export default function Tutor() {
               </div>
             </div>
             <div className={styles.positions_item}>
-              <h6>Oyefeso Afolabi</h6>
-              <p>Managing Director</p>
+              <div className={styles.positions_name}>
+                <h6>Oyefeso Afolabi</h6>
+                <p>Managing Director</p>
+              </div>
+
               <div className={styles.icons}>
                 <div className={styles.icon}>
                   <Image
@@ -64,8 +69,10 @@ export default function Tutor() {
               </div>
             </div>
             <div className={styles.positions_item}>
-              <h6>Oyefeso Afolabi</h6>
-              <p>Managing Director</p>
+              <div className={styles.positions_name}>
+                <h6>Oyefeso Afolabi</h6>
+                <p>Managing Director</p>
+              </div>
               <div className={styles.icons}>
                 <div className={styles.icon}>
                   <Image
@@ -84,8 +91,10 @@ export default function Tutor() {
               </div>
             </div>
             <div className={styles.positions_item}>
-              <h6>Oyefeso Afolabi</h6>
-              <p>Managing Director</p>
+              <div className={styles.positions_name}>
+                <h6>Oyefeso Afolabi</h6>
+                <p>Managing Director</p>
+              </div>
               <div className={styles.icons}>
                 <div className={styles.icon}>
                   <Image
@@ -104,8 +113,10 @@ export default function Tutor() {
               </div>
             </div>
             <div className={styles.positions_item}>
-              <h6>Oyefeso Afolabi</h6>
-              <p>Managing Director</p>
+              <div className={styles.positions_name}>
+                <h6>Oyefeso Afolabi</h6>
+                <p>Managing Director</p>
+              </div>
               <div className={styles.icons}>
                 <div className={styles.icon}>
                   <Image
@@ -124,8 +135,10 @@ export default function Tutor() {
               </div>
             </div>
             <div className={styles.positions_item}>
-              <h6>Oyefeso Afolabi</h6>
-              <p>Managing Director</p>
+              <div className={styles.positions_name}>
+                <h6>Oyefeso Afolabi</h6>
+                <p>Managing Director</p>
+              </div>
               <div className={styles.icons}>
                 <div className={styles.icon}>
                   <Image

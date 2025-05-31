@@ -26,6 +26,9 @@
   font-size: 20px;
   line-height: 1.6;
   color: white;
+  @media (max-width: 800px) {
+    font-size: 14px;
+  }
 }
 
 .card {
@@ -33,12 +36,19 @@
   justify-content: space-between;
   align-items: center;
   gap: 44px;
+  @media (max-width: 800px) {
+    flex-wrap: wrap;
+  }
 }
+
 .positions {
   width: 100%;
   display: flex;
   flex-direction: column;
   gap: 15px;
+  // @media (max-width: 800px) {
+  //   width: 340px;
+  // }
   &_item {
     display: flex;
     align-items: center;
@@ -48,6 +58,7 @@
     background-color: #0c2526;
     padding: 34px 20px;
     border-radius: 20px;
+
     &:hover {
       background-color: #e8ffb0;
       color: #000000;
@@ -71,6 +82,27 @@
     img {
       object-fit: cover;
       border-radius: 29px;
+      @media (max-width: 800px) {
+        width: 340px;
+        height: 416px;
+      }
+    }
+  }
+  &_name {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    @media (max-width: 800px) {
+      flex-direction: column;
+      gap: 1px;
+      h6 {
+        font-size: large;
+      }
+      p {
+        font-size: medium;
+      }
     }
   }
 }
